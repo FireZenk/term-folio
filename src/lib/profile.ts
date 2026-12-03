@@ -24,6 +24,13 @@ export const projects: Project[] = [
     stack: ["Next.js", "TypeScript", "Tailwind CSS"],
     repo: `${GITHUB}/term-folio`,
   },
+  {
+    name: "quake-globe",
+    pitch: "Live USGS earthquakes on a 3D globe you can spin, filter and replay.",
+    stack: ["Vite", "React Three Fiber", "TypeScript", "USGS GeoJSON"],
+    repo: `${GITHUB}/quake-globe`,
+    demo: "https://firezenk.github.io/quake-globe/",
+  },
 ];
 
 export const skillGroups: SkillGroup[] = [
